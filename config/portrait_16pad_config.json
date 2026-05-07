@@ -1,0 +1,306 @@
+{
+  "camera": {
+    "index": 0,
+    "width": 960,
+    "height": 540,
+    "flip_horizontal": false,
+    "rotation_degrees": 0,
+    "buffer_size": 1,
+    "latest_frame_only": true
+  },
+  "paper": {
+    "width": 210.0,
+    "height": 297.0,
+    "calibration_marker_margin_mm": 10.0,
+    "calibration_marker_size_mm": 16.0,
+    "calibration_marker_ids": [0, 1, 2, 3]
+  },
+  "tracking": {
+    "max_num_hands": 2,
+    "min_detection_confidence": 0.65,
+    "min_tracking_confidence": 0.65,
+    "swap_left_right_labels": true,
+    "pad_cooldown_ms": 250,
+    "pad_target_radius_mm": 5.0,
+    "pad_trigger_mode": "full_pad",
+    "pad_dwell_ms": 0,
+    "pad_stability_radius_mm": 4.5,
+    "pad_two_finger_margin_mm": 4.0,
+    "continuous_update_hz": 20.0,
+    "exit_margin_mm": 3.0,
+    "processing_width": 640,
+    "draw_landmarks": true
+  },
+  "osc": {
+    "host": "127.0.0.1",
+    "port": 11000
+  },
+  "midi": {
+    "enabled": true,
+    "output_name": "LoopMIDI Port 1"
+  },
+  "zones": [
+    {
+      "id": "pad_13",
+      "enabled": false,
+      "label": "Pad 13",
+      "kind": "pad",
+      "x": 32.0,
+      "y": 42.0,
+      "width": 32.0,
+      "height": 48.0,
+      "action": {
+        "type": "midi_note",
+        "note": 48,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_14",
+      "enabled": false,
+      "label": "Pad 14",
+      "kind": "pad",
+      "x": 70.0,
+      "y": 42.0,
+      "width": 32.0,
+      "height": 48.0,
+      "action": {
+        "type": "midi_note",
+        "note": 49,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_15",
+      "enabled": false,
+      "label": "Pad 15",
+      "kind": "pad",
+      "x": 108.0,
+      "y": 42.0,
+      "width": 32.0,
+      "height": 48.0,
+      "action": {
+        "type": "midi_note",
+        "note": 50,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_16",
+      "enabled": false,
+      "label": "Pad 16",
+      "kind": "pad",
+      "x": 146.0,
+      "y": 42.0,
+      "width": 32.0,
+      "height": 48.0,
+      "action": {
+        "type": "midi_note",
+        "note": 51,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_9",
+      "label": "Pad 9",
+      "kind": "pad",
+      "x": 26.0,
+      "y": 46.0,
+      "width": 40.0,
+      "height": 32.0,
+      "action": {
+        "type": "midi_note",
+        "note": 44,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_10",
+      "label": "Pad 10",
+      "kind": "pad",
+      "x": 144.0,
+      "y": 46.0,
+      "width": 40.0,
+      "height": 32.0,
+      "action": {
+        "type": "midi_note",
+        "note": 45,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_11",
+      "enabled": false,
+      "label": "Pad 11",
+      "kind": "pad",
+      "x": 108.0,
+      "y": 96.0,
+      "width": 32.0,
+      "height": 48.0,
+      "action": {
+        "type": "midi_note",
+        "note": 46,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_12",
+      "enabled": false,
+      "label": "Pad 12",
+      "kind": "pad",
+      "x": 146.0,
+      "y": 96.0,
+      "width": 32.0,
+      "height": 48.0,
+      "action": {
+        "type": "midi_note",
+        "note": 47,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_5",
+      "label": "Pad 5",
+      "kind": "pad",
+      "x": 26.0,
+      "y": 138.0,
+      "width": 40.0,
+      "height": 32.0,
+      "action": {
+        "type": "midi_note",
+        "note": 40,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_6",
+      "label": "Pad 6",
+      "kind": "pad",
+      "x": 144.0,
+      "y": 138.0,
+      "width": 40.0,
+      "height": 32.0,
+      "action": {
+        "type": "midi_note",
+        "note": 41,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_7",
+      "label": "Pad 7",
+      "kind": "pad",
+      "x": 26.0,
+      "y": 92.0,
+      "width": 40.0,
+      "height": 32.0,
+      "action": {
+        "type": "midi_note",
+        "note": 42,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_8",
+      "label": "Pad 8",
+      "kind": "pad",
+      "x": 144.0,
+      "y": 92.0,
+      "width": 40.0,
+      "height": 32.0,
+      "action": {
+        "type": "midi_note",
+        "note": 43,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_1",
+      "label": "Pad 1",
+      "kind": "pad",
+      "x": 26.0,
+      "y": 230.0,
+      "width": 40.0,
+      "height": 32.0,
+      "action": {
+        "type": "midi_note",
+        "note": 36,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_2",
+      "label": "Pad 2",
+      "kind": "pad",
+      "x": 144.0,
+      "y": 230.0,
+      "width": 40.0,
+      "height": 32.0,
+      "action": {
+        "type": "midi_note",
+        "note": 37,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_3",
+      "label": "Pad 3",
+      "kind": "pad",
+      "x": 26.0,
+      "y": 184.0,
+      "width": 40.0,
+      "height": 32.0,
+      "action": {
+        "type": "midi_note",
+        "note": 38,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_4",
+      "label": "Pad 4",
+      "kind": "pad",
+      "x": 144.0,
+      "y": 184.0,
+      "width": 40.0,
+      "height": 32.0,
+      "action": {
+        "type": "midi_note",
+        "note": 39,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    }
+  ]
+}

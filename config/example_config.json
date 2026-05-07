@@ -1,0 +1,170 @@
+{
+  "camera": {
+    "index": 0,
+    "width": 960,
+    "height": 540,
+    "flip_horizontal": false,
+    "buffer_size": 1,
+    "latest_frame_only": true
+  },
+  "paper": {
+    "width": 297.0,
+    "height": 210.0,
+    "calibration_marker_margin_mm": 10.0,
+    "calibration_marker_size_mm": 16.0,
+    "calibration_marker_ids": [0, 1, 2, 3]
+  },
+  "tracking": {
+    "max_num_hands": 2,
+    "min_detection_confidence": 0.65,
+    "min_tracking_confidence": 0.65,
+    "pad_cooldown_ms": 250,
+    "pad_target_radius_mm": 8.0,
+    "pad_trigger_mode": "two_finger",
+    "pad_dwell_ms": 0,
+    "pad_stability_radius_mm": 4.5,
+    "pad_two_finger_margin_mm": 8.0,
+    "continuous_update_hz": 20.0,
+    "exit_margin_mm": 3.0,
+    "processing_width": 640,
+    "draw_landmarks": false
+  },
+  "osc": {
+    "host": "127.0.0.1",
+    "port": 11000
+  },
+  "midi": {
+    "enabled": true,
+    "output_name": "LoopMIDI Port 1"
+  },
+  "zones": [
+    {
+      "id": "pad_5",
+      "label": "Pad 5",
+      "kind": "pad",
+      "x": 33.5,
+      "y": 31.0,
+      "width": 50.0,
+      "height": 68.0,
+      "action": {
+        "type": "midi_note",
+        "note": 40,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_6",
+      "label": "Pad 6",
+      "kind": "pad",
+      "x": 93.5,
+      "y": 31.0,
+      "width": 50.0,
+      "height": 68.0,
+      "action": {
+        "type": "midi_note",
+        "note": 41,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_7",
+      "label": "Pad 7",
+      "kind": "pad",
+      "x": 153.5,
+      "y": 31.0,
+      "width": 50.0,
+      "height": 68.0,
+      "action": {
+        "type": "midi_note",
+        "note": 42,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_8",
+      "label": "Pad 8",
+      "kind": "pad",
+      "x": 213.5,
+      "y": 31.0,
+      "width": 50.0,
+      "height": 68.0,
+      "action": {
+        "type": "midi_note",
+        "note": 43,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_1",
+      "label": "Pad 1",
+      "kind": "pad",
+      "x": 33.5,
+      "y": 111.0,
+      "width": 50.0,
+      "height": 68.0,
+      "action": {
+        "type": "midi_note",
+        "note": 36,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_2",
+      "label": "Pad 2",
+      "kind": "pad",
+      "x": 93.5,
+      "y": 111.0,
+      "width": 50.0,
+      "height": 68.0,
+      "action": {
+        "type": "midi_note",
+        "note": 37,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_3",
+      "label": "Pad 3",
+      "kind": "pad",
+      "x": 153.5,
+      "y": 111.0,
+      "width": 50.0,
+      "height": 68.0,
+      "action": {
+        "type": "midi_note",
+        "note": 38,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    },
+    {
+      "id": "pad_4",
+      "label": "Pad 4",
+      "kind": "pad",
+      "x": 213.5,
+      "y": 111.0,
+      "width": 50.0,
+      "height": 68.0,
+      "action": {
+        "type": "midi_note",
+        "note": 39,
+        "velocity": 110,
+        "duration_ms": 120,
+        "channel": 0
+      }
+    }
+  ]
+}
